@@ -1,0 +1,485 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "compra-de-productos;agregar-un-producto-al-carrito-desde-la-página-de-productos",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Agregar un producto al carrito desde la página de productos",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 299552699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "que estoy logueado como \"standard_user\" con contraseña \"secret_sauce\"",
+            "match": {
+              "location": "steps\\steps.js:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1976050500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "agrego un producto al carrito",
+            "match": {
+              "location": "steps\\steps.js:60"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 39271499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "debería ver el icono del carrito con el número \"1\"",
+            "match": {
+              "location": "steps\\steps.js:64"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5309499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 68375300
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "compra-de-productos;ver-los-productos-agregados-en-el-carrito-de-compras",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Ver los productos agregados en el carrito de compras",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 246175600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "que estoy logueado como \"standard_user\" con contraseña \"secret_sauce\"",
+            "match": {
+              "location": "steps\\steps.js:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1618000500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "agrego un producto al carrito",
+            "match": {
+              "location": "steps\\steps.js:60"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 54396799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "voy al carrito de compras",
+            "match": {
+              "location": "steps\\steps.js:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 55103100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "debería ver el producto en el carrito",
+            "match": {
+              "location": "steps\\steps.js:73"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3801199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 73275400
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "compra-de-productos;agregar-producto-al-carrito-y-completar-compra",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Agregar producto al carrito y completar compra",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 245125299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "que estoy logueado como \"standard_user\" con contraseña \"secret_sauce\"",
+            "match": {
+              "location": "steps\\steps.js:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1882490299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "agrego un producto al carrito",
+            "match": {
+              "location": "steps\\steps.js:60"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47029599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "voy al carrito de compras",
+            "match": {
+              "location": "steps\\steps.js:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 42332199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "debería ver el producto en el carrito",
+            "match": {
+              "location": "steps\\steps.js:73"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2648900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "completo la compra con los datos \"Juan\", \"Perez\", \"12345\"",
+            "match": {
+              "location": "steps\\steps.js:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 167149500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "debería ver la confirmación de compra",
+            "match": {
+              "location": "steps\\steps.js:84"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4271700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 51112699
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "compra-de-productos",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Compra de productos",
+    "tags": [],
+    "uri": "features\\compras.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login;inicio-de-sesión-con-credenciales-válidas",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Inicio de sesión con credenciales válidas",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 247785699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "que estoy en la página de login",
+            "match": {
+              "location": "steps\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1539221900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "ingreso el usuario \"standard_user\" y la contraseña \"secret_sauce\"",
+            "match": {
+              "location": "steps\\steps.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 126355400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "debería iniciar sesión correctamente",
+            "match": {
+              "location": "steps\\steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 265499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 54586800
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;inicio-de-sesión-con-credenciales-inválidas",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Inicio de sesión con credenciales inválidas",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 249621900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "que estoy en la página de login",
+            "match": {
+              "location": "steps\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1522436999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "ingreso el usuario \"locked_out_user\" y la contraseña \"secret_sauce\"",
+            "match": {
+              "location": "steps\\steps.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 100303599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "debería ver un mensaje de error de inicio de sesión",
+            "match": {
+              "location": "steps\\steps.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4454699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 343709000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;usuario-bloqueado-no-puede-acceder-a-la-página-de-productos",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "Usuario bloqueado no puede acceder a la página de productos",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 249198500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 14,
+            "name": "que estoy en la página de login",
+            "match": {
+              "location": "steps\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1501980900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "ingreso el usuario \"locked_out_user\" y la contraseña \"secret_sauce\"",
+            "match": {
+              "location": "steps\\steps.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 100730499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "debería ver un mensaje de error de inicio de sesión",
+            "match": {
+              "location": "steps\\steps.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2638700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "no debería poder acceder a la página de productos",
+            "match": {
+              "location": "steps\\steps.js:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 268999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 46435899
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]
